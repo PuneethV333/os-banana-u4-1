@@ -1,6 +1,6 @@
 # PES-VCS Project Report
 
-- Name: `Shakthi Raja G P`
+- Name: `Puneeth V`
 - SRN: `PES1UG25CS843`
 
 ## Overview
@@ -31,7 +31,7 @@ Commands used:
 ```bash
 make clean
 make all
-export PES_AUTHOR="Shakthi Raja G P <PES1UG25CS843>"
+export Puneeth V <PES1UG25CS686>"
 ./test_objects
 ./test_tree
 make test-integration
@@ -53,7 +53,7 @@ make test_objects
 ./test_objects
 ```
 
-![Figure 1A - Phase 1 object storage tests](docs/screenshots/phase1-1a-object-tests.png)
+![Figure 1A - Phase 1 object storage tests](docs/screenshots/1.png)
 
 ### Figure 1B: Sharded Object Store Layout
 
@@ -68,7 +68,7 @@ mkdir -p .pes/objects .pes/refs/heads
 find .pes/objects -type f | sort
 ```
 
-![Figure 1B - Sharded object store layout](docs/screenshots/phase1-1b-object-store.png)
+![Figure 1B - Sharded object store layout](docs/screenshots/2.png)
 
 ## Phase 2: Tree Objects
 
@@ -86,7 +86,7 @@ make test_tree
 ./test_tree
 ```
 
-![Figure 2A - Tree tests](docs/screenshots/phase2-2a-tree-tests.png)
+![Figure 2A - Tree tests](docs/screenshots/3.png)
 
 ### Figure 2B: Raw Tree Object Hex Dump
 
@@ -97,7 +97,7 @@ Commands used:
 ```bash
 make clean
 make pes
-export PES_AUTHOR="Shakthi Raja G P <PES1UG25CS843>"
+export PES_AUTHOR="Puneeth V <PES1UG25CS686>"
 rm -rf demo-tree
 mkdir demo-tree
 cd demo-tree
@@ -111,9 +111,9 @@ find .pes/objects -type f | sort
 xxd .pes/objects/94/391d5157dcd85f5b155682c92267ebb573db485f26fe83dcc1308096562897 | head -20
 ```
 
-![Figure 2B-1 - Tree object paths](docs/screenshots/phase2-2b-tree-hexdump-01.png)
+![Figure 2B-1 - Tree object paths](docs/screenshots/phase2-1.png)
 
-![Figure 2B-2 - Hex dump of a tree object](docs/screenshots/phase2-2b-tree-hexdump-02.png)
+![Figure 2B-2 - Hex dump of a tree object](docs/screenshots/phase2-1.png)
 
 ## Phase 3: The Index And Staging Area
 
@@ -136,9 +136,8 @@ printf 'world\n' > file2.txt
 ./pes status
 ```
 
-![Figure 3A-1 - Repository initialization and add workflow](docs/screenshots/phase3-3a-add-status-workflow-01.png)
+![Figure 3A-1 - Repository initialization and add workflow](docs/screenshots/4.png)
 
-![Figure 3A-2 - Status output after staging files](docs/screenshots/phase3-3a-add-status-workflow-02.png)
 
 ### Figure 3B: Index File Contents
 
@@ -150,7 +149,7 @@ Command used:
 cat .pes/index
 ```
 
-![Figure 3B - Index file contents](docs/screenshots/phase3-3b-index-contents.png)
+![Figure 3B - Index file contents](docs/screenshots/5.png)
 
 ## Phase 4: Commits And History
 
@@ -165,7 +164,7 @@ Commands used:
 ```bash
 make clean
 make pes
-export PES_AUTHOR="Shakthi Raja G P <PES1UG25CS843>"
+export PES_AUTHOR="Puneeth V <PES1UG25CS686>"
 rm -rf .pes
 ./pes init
 printf 'Hello\n' > hello.txt
@@ -180,9 +179,8 @@ printf 'Goodbye\n' > bye.txt
 ./pes log
 ```
 
-![Figure 4A-1 - Commit creation workflow](docs/screenshots/phase4-4a-commit-log-01.png)
+![Figure 4A-1 - Commit creation workflow](docs/screenshots/6.png)
 
-![Figure 4A-2 - Commit log output](docs/screenshots/phase4-4a-commit-log-02.png)
 
 ### Figure 4B: Files Inside The `.pes` Repository
 
@@ -194,7 +192,7 @@ Command used:
 find .pes -type f | sort
 ```
 
-![Figure 4B - Files inside the .pes repository](docs/screenshots/phase4-4b-pes-files.png)
+![Figure 4B - Files inside the .pes repository](docs/screenshots/7.png)
 
 ### Figure 4C: Reference Chain
 
@@ -207,7 +205,7 @@ cat .pes/refs/heads/main
 cat .pes/HEAD
 ```
 
-![Figure 4C - Reference chain](docs/screenshots/phase4-4c-reference-chain.png)
+![Figure 4C - Reference chain](docs/screenshots/8.png)
 
 ## Final Integration Test
 
@@ -219,9 +217,8 @@ Commands used:
 make test-integration
 ```
 
-![Figure Final-1 - Integration workflow output](docs/screenshots/final-integration-test-01.png)
+![Figure Final-1 - Integration workflow output](docs/screenshots/9.png)
 
-![Figure Final-2 - Integration workflow continuation](docs/screenshots/final-integration-test-02.png)
 
 ## Analysis Answers
 
